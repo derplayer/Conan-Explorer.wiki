@@ -49,9 +49,9 @@ There are 3 window indices:
 * 2 - Bottom Window
 
 There are 3 tail types:
-* 1 - Speech tail (without outline) 
-* 2 - Speech tail
-* 3 - Thinking tail
+* 1 - Speech tail (without outline) ![](https://github.com/derplayer/Conan-Explorer/blob/master/wiki/images/tail_1.png)
+* 2 - Speech tail ![](https://github.com/derplayer/Conan-Explorer/blob/master/wiki/images/tail_2.png)
+* 3 - Thinking tail ![](https://github.com/derplayer/Conan-Explorer/blob/master/wiki/images/tail_3.png)
 
 _Example: #SPEECH:1,2_
 
