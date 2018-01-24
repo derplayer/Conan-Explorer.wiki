@@ -190,7 +190,7 @@ There are 15(+1) colors:
 * 14 - Light Dark Green (0, 160, 0)
 * 15 - Light Dark Red (192, 0, 0)
 
-_Example: %COL(1):
+_Example: %COL(1):_
 
 ***
 
