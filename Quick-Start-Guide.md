@@ -1,4 +1,4 @@
-This is a quick guide to start translating
+This is a rough quick guide to start translating which will be improved in the future
 1. Go to "File > Open"
 2. Select the file type "PSX Image (*.cue/*.bin)" and select the "Meitantei Conan (Japan)" .bin or .cue file
 3. When everything is finished go to the "Tools > Script Editor..."
