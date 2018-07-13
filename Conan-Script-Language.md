@@ -14,7 +14,7 @@ Here are all the commands needed to create basic dialogs
 
 **#WINDOW:**{Y-Position},{Window Type},{X-Position}
 
-This command is used to create a new window
+This command is used to create a new dialog window
 
 There are 6 window types:
 * 0 - Blue Selection Window
@@ -34,6 +34,46 @@ There are 2 x-position values:
 * 2 - Right
 
 _Example: #WINDOW:1,2,1_
+
+***
+
+**#WINDOW:**{Y-Position},{Window Type},{X-Position},{Y-Offset?},{X-Width},{Y-Height}
+
+This command is used to create a new selection dialog window
+
+There are 6 window types:
+* 0 - Blue Selection Window
+* 1 - Blue Selection Window
+* 2 - Blue Dialog Window
+* 3 - Red Selection Window
+* 4 - Red Selection Window
+* 5 - Green Selection Window
+* 6 - Yellow Selection Window
+
+There are 2 y-position values:
+* 1 - Top
+* 2 - Bottom
+
+There are 2 x-position values:
+* 1 - Left
+* 2 - Right
+
+y-offset values:
+* 1 - 1 Line down
+* 2 - 2 Lines down
+* etc...
+
+x-width values:
+* 1 - 1 Character
+* 2 - 2 Characters
+* etc...
+
+y-height values:
+* 1 - 1 Line
+* 2 - 2 Lines
+* etc...
+
+_Example: #WINDOW:0,5,1,2,15,6_
 
 ***
 
